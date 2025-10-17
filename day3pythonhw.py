@@ -1,25 +1,25 @@
-is_logged_in = True
-is_subscribed = False
+is_logged_in=True
+is_subscribed=False
 
-User_credits=100
+user_credits=100
 max_credits=200
 min_credits=50
 
-credits_valid=min_credits< User_credits < max_credits
+credits_valid=min_credits<=user_credits<=max_credits
 
+bonus_eligible=is_subscribed or user_credits> min_credits
 
-bonus_eligible=is_subscribed or user_credits>min_credits
-
-user_credits+=150
-user_credits=20
+user_credits+=50
+user_credits-=20
 user_credits*=2
 user_credits%=150
 
 power_result=user_credits**2
 
-full__access=is_logged_in and is_subscribed
+full_access=is_logged_in and is_subscribed
 
 is_true_login=is_logged_in is True
+
 access_result=is_logged_in or is_subscribed and False
 
 print("is_logged_in:", is_logged_in)
@@ -30,4 +30,4 @@ print("user_credits:", user_credits)
 print("power_result:", power_result)
 print("full_access:", full_access)
 print("is_true_login:", is_true_login)
-print("access_result:", access_result
+print("access_result:", access_result)
